@@ -1,0 +1,20 @@
+PIPS AMERICA TRADER LATAM — SITIO WEB ACTUALIZADO
+
+Enlaces conectados:
+- Telegram: https://t.me/+sLrFNKtfp4sxZDc5
+- Canal de YouTube: https://youtube.com/@americatraderlatam1
+
+ARCHIVO PRINCIPAL
+- index.html: abre este archivo en tu navegador para revisar la página.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Entra en tu repositorio de GitHub.
+2. Abre el archivo index.html y pulsa el lápiz (Edit).
+3. Reemplaza el contenido con el index.html de este paquete, o sube el nuevo index.html mediante Add file > Upload files.
+4. Confirma los cambios con Commit changes.
+5. Si GitHub Pages ya está activado, publicará la actualización automáticamente.
+
+OPERATIVA EN VIVO
+El botón de YouTube abre tu canal. Para mostrar una transmisión dentro de la página, necesitarás iniciar un directo en YouTube y después integrar el enlace de inserción del directo. Esta versión no se conecta a tu bróker ni publica operaciones automáticamente.
+
+No compartas contraseñas, claves API ni datos privados de tu cuenta de trading.

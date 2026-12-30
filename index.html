@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pips America Trader LATAM: análisis de Oro, Bitcoin y DJ30, comunidad y seguimiento de operativa.">
+<meta name="theme-color" content="#080d18">
+<title>Pips America Trader LATAM | Trading con disciplina</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#142238;--gold:#e9b949;--white:#f5f7fb;--muted:#a9b5c8;--line:#27364d;--green:#36d6a0;--red:#ff7373}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#080d18ed;border-bottom:1px solid var(--line);backdrop-filter:blur(14px)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.7px}.mark{width:43px;height:43px;border:1.5px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:17px;box-shadow:0 0 22px #e9b94920}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2.2px}.navlinks{display:flex;gap:23px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:#171207;padding:12px 19px;border-radius:9px;font-weight:850;font-size:14px;border:1px solid var(--gold);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:transparent;color:var(--white);border-color:#53647c}
+.hero{padding:95px 0 70px;background:radial-gradient(ellipse at 77% 25%,#263956 0,transparent 42%),linear-gradient(130deg,#0c1728,#080d18 65%);border-bottom:1px solid var(--line)}.eyebrow{font-size:11px;letter-spacing:2.8px;text-transform:uppercase;color:var(--gold);font-weight:900}.hero h1{font-size:clamp(42px,7vw,78px);line-height:1.02;letter-spacing:-2.7px;margin:18px 0;max-width:850px}.hero h1 span{color:var(--gold)}.lead{max-width:690px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero-note{font-size:12px;color:#8593a8;margin-top:20px}
+.ticker{border-bottom:1px solid var(--line);background:#0c1422;padding:12px 0}.ticker-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:12px}.ticker b{color:var(--white);margin-right:6px}.ticker span{color:var(--gold)}
+section{padding:76px 0}.section-head{max-width:720px;margin-bottom:30px}h2{font-size:clamp(29px,4vw,43px);line-height:1.15;margin:9px 0 13px;letter-spacing:-.8px}h3{margin:8px 0;font-size:20px}p{color:var(--muted);margin:8px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:linear-gradient(145deg,var(--panel),#0e1726);border:1px solid var(--line);border-radius:15px;padding:23px}.asset-icon{font-size:25px}.symbol{color:var(--gold);font-size:11px;font-weight:900;letter-spacing:1.8px}
+.dark{background:#0c1422;border-block:1px solid var(--line)}.live-layout{display:grid;grid-template-columns:1.55fr .8fr;gap:18px}.live-screen{min-height:350px;background:linear-gradient(135deg,#121f32,#080d18);border:1px solid #34465f;border-radius:16px;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;position:relative;overflow:hidden}.live-screen:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 35%,#e9b9490b 50%,transparent 65%)}.live-content{position:relative;max-width:460px}.live-icon{width:64px;height:64px;border-radius:50%;border:1px solid #52627a;display:grid;place-items:center;margin:0 auto 17px;color:var(--gold);font-size:25px}.status{display:inline-flex;align-items:center;gap:7px;border:1px solid #42516a;border-radius:30px;padding:5px 11px;font-size:11px;color:var(--muted);letter-spacing:1px}.dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}.side-stack{display:grid;gap:15px}.info-line{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font-size:13px}.info-line:last-child{border:0}.info-line span{color:var(--muted)}
+.chartbox{background:var(--panel);border:1px solid var(--line);border-radius:15px;overflow:hidden}.chart-title{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px}.tradingview-widget-container{width:100%;min-height:430px}.tradingview-widget-container iframe{width:100%!important}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.number{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:2px}
+.cta{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:32px;background:linear-gradient(120deg,#172940,#101a2a);border:1px solid #354963;border-radius:18px}.cta h2{font-size:30px}
+.disclaimer{font-size:11px;color:#8290a5;margin-top:24px;max-width:1000px}
+footer{padding:27px 0;border-top:1px solid var(--line);color:#8491a5;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.navlinks{display:none}.hero{padding:68px 0}.grid3,.steps,.live-layout{grid-template-columns:1fr}.live-screen{min-height:280px}.cta{align-items:flex-start;flex-direction:column}section{padding:58px 0}.ticker-inner{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#inicio"><span class="mark">PA</span><span>PIPS AMERICA<small>TRADER LATAM</small></span></a>
+<div class="navlinks"><a href="#mercados">Mercados</a><a href="#en-vivo">Operativa en vivo</a><a href="#analisis">Gráficos</a><a href="#metodo">Metodología</a></div>
+<a class="btn" href="#comunidad">Comunidad ↗</a>
+</nav></div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap">
+<div class="eyebrow">Trading · Análisis · Comunidad LATAM</div>
+<h1>Decisiones con criterio.<br><span>Trading con disciplina.</span></h1>
+<p class="lead">Bienvenido a Pips America Trader LATAM. Un espacio dedicado al seguimiento de Oro, Bitcoin y DJ30, con análisis de mercado, educación y acceso a nuestra comunidad.</p>
+<div class="actions"><a class="btn" href="#en-vivo">Ver operativa en vivo</a><a class="btn ghost" href="#analisis">Ver gráficos del mercado</a></div>
+<div class="hero-note">El mercado no siempre ofrece oportunidades. Esperar una confirmación también es parte del plan.</div>
+</div></section>
+<div class="ticker"><div class="wrap ticker-inner"><div><b>XAUUSD</b><span>ORO</span></div><div><b>BTCUSD</b><span>BITCOIN</span></div><div><b>DJI</b><span>DOW JONES 30</span></div><div>Información de mercado para fines educativos</div></div></div>
+<section id="mercados"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Mercados principales</div><h2>Enfoque en los activos que seguimos</h2><p>Consulta los mercados principales de nuestra comunidad. Los escenarios y análisis no representan promesas de rentabilidad ni recomendaciones personalizadas.</p></div>
+<div class="grid3">
+<article class="card"><div class="asset-icon">🥇</div><div class="symbol">XAUUSD</div><h3>Oro</h3><p>Análisis de tendencia, estructura, zonas de interés y posibles retrocesos del oro.</p></article>
+<article class="card"><div class="asset-icon">₿</div><div class="symbol">BTCUSD</div><h3>Bitcoin</h3><p>Seguimiento de volatilidad, soportes, resistencias y estructura del mercado cripto.</p></article>
+<article class="card"><div class="asset-icon">📊</div><div class="symbol">DJ30</div><h3>Dow Jones 30</h3><p>Lectura de tendencia, impulso y niveles técnicos del índice bursátil.</p></article>
+</div></div></section>
+<section class="dark" id="en-vivo"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Seguimiento en directo</div><h2>Operativa en vivo</h2><p>Este espacio está preparado para mostrar una transmisión en directo de tu pantalla de trading. La emisión aparecerá aquí cuando conectes tu canal de YouTube Live.</p></div>
+<div class="live-layout">
+<div class="live-screen"><div class="live-content"><div class="live-icon">▶</div><div class="status"><i class="dot"></i> ESPACIO DE TRANSMISIÓN</div><h3>La transmisión se mostrará aquí</h3><p>Conecta tu canal de YouTube Live para que los visitantes puedan observar tus análisis y tu operativa en tiempo real.</p><a class="btn" href="https://youtube.com/@americatraderlatam1" target="_blank" rel="noopener">Ver canal de YouTube ↗</a><a class="btn ghost" href="https://support.google.com/youtube/answer/2474026" target="_blank" rel="noopener">Cómo iniciar un directo gratis ↗</a></div></div>
+<div class="side-stack">
+<div class="card"><div class="symbol">SEGUIMIENTO</div><h3>Qué podrás compartir</h3><div class="info-line"><b>📈 Análisis</b><span>En pantalla</span></div><div class="info-line"><b>🎯 Entradas y salidas</b><span>En directo</span></div><div class="info-line"><b>🛡️ Gestión del riesgo</b><span>Educativo</span></div></div>
+<div class="card"><div class="symbol">IMPORTANTE</div><h3>Transparencia</h3><p>Una transmisión permite observar la operativa, pero no verifica por sí sola los resultados de una cuenta. Evita publicar datos privados, contraseñas o información de acceso al bróker.</p></div>
+</div></div></div></section>
+<section id="analisis"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Herramientas de mercado</div><h2>Gráfico interactivo</h2><p>Gráfico público de TradingView para consultar el movimiento del mercado. Los precios y horarios dependen de la fuente de datos y pueden tener retrasos.</p></div>
+<div class="chartbox"><div class="chart-title"><b>Oro · XAUUSD</b><span class="status">GRÁFICO DE REFERENCIA</span></div>
+<div class="tradingview-widget-container"><div id="tradingview_chart"></div>
+<script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+<script type="text/javascript">
+(function(){if(window.TradingView){new TradingView.widget({autosize:true,symbol:"OANDA:XAUUSD",interval:"60",timezone:"Etc/UTC",theme:"dark",style:"1",locale:"es",enable_publishing:false,hide_top_toolbar:false,hide_legend:false,save_image:false,container_id:"tradingview_chart",allow_symbol_change:true});}})();
+</script></div></div>
+<p style="font-size:12px;margin-top:10px">Puedes cambiar el símbolo desde las herramientas del gráfico, si el proveedor lo permite.</p>
+</div></section>
+<section class="dark" id="metodo"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Nuestra metodología</div><h2>Primero el plan. Después la operación.</h2><p>Promovemos un enfoque disciplinado y responsable: analizar, esperar confirmación y gestionar el riesgo.</p></div>
+<div class="steps">
+<div class="card"><div class="number">01 / ANALIZAR</div><h3>Leer la estructura</h3><p>Identificar tendencia, zonas relevantes y contexto antes de plantear un escenario.</p></div>
+<div class="card"><div class="number">02 / CONFIRMAR</div><h3>Esperar el momento</h3><p>Evitar entradas impulsivas y reconocer cuándo todavía no existe una confirmación suficiente.</p></div>
+<div class="card"><div class="number">03 / GESTIONAR</div><h3>Cuidar el capital</h3><p>Definir el riesgo antes de operar y respetar el plan. No existen señales infalibles.</p></div>
+</div></div></section>
+<section id="comunidad"><div class="wrap">
+<div class="cta"><div><div class="eyebrow">Pips America Trader LATAM</div><h2>Conecta con nuestra comunidad</h2><p>Únete a nuestro espacio de Telegram para recibir información y novedades.</p></div><div class="actions"><a class="btn" href="https://t.me/+sLrFNKtfp4sxZDc5" target="_blank" rel="noopener">Abrir Telegram ↗</a><a class="btn ghost" href="https://youtube.com/@americatraderlatam1" target="_blank" rel="noopener">Canal de YouTube ↗</a></div></div>
+<p class="disclaimer">AVISO DE RIESGO: El trading de divisas, metales, índices y criptomonedas implica un riesgo elevado y puede provocar pérdidas sustanciales. El contenido de esta página es exclusivamente informativo y educativo; no constituye asesoramiento financiero ni una recomendación de inversión. Ninguna operación o resultado está garantizado. Los resultados pasados no garantizan resultados futuros. Antes de operar, infórmate sobre los riesgos y utiliza una gestión del capital adecuada.</p>
+</div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2026 Pips America Trader LATAM</span><span>Disciplina · Análisis · Comunidad</span></div></footer>
+</body></html>
